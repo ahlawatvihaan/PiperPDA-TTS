@@ -3,9 +3,10 @@ A very simple and honestly rudimentary code that uses piper tts to convert text 
 
 This creates a file called "test.wav" and then plays it, and then automatically deletes it from your pc
 
----------------Python Libraries Required--------------------
-os
-sounddevice ( sd )
-soundfile ( sf )
-wave
-piper-tts
+-----------------------------------------------------------------Python Libraries Required--------------------------------------------------------
+
+1. os
+2. sounddevice ( sd )
+3. soundfile ( sf )
+4. wave
+5. piper-tts
